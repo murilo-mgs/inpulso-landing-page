@@ -607,7 +607,42 @@
             .gA.reveal .op-card, .opt-a .case.reveal li { opacity: 1; transform: none; }
             .opt-a .ladder-line i { transform: scaleX(1); transition: none; }
         }
-    </style>
+    
+        /* ===== Resultados Black Friday 2026 ===== */
+        .bf { margin: 0 0 84px; }
+        .bf-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 34px; flex-wrap: wrap; }
+        .bf-head h3 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); max-width: 22ch; margin-top: 14px; }
+        .bf-head h3 em { font-style: italic; color: var(--gold); }
+        .bf-note { font-size: .82rem; color: var(--text-dim); max-width: 34ch; }
+        .bf-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+        .bf-card {
+            display: flex; flex-direction: column; padding: 30px 28px 28px;
+            background: var(--cream-card); border: 1px solid var(--navy); border-radius: 4px;
+            box-shadow: 8px 8px 0 var(--sage); transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+        }
+        .bf-card:hover { transform: translate(-3px, -3px); box-shadow: 12px 12px 0 var(--sage-deep); }
+        .bf-tag {
+            align-self: flex-start; font-family: var(--sans); font-size: .66rem; font-weight: 600; letter-spacing: .2em;
+            text-transform: uppercase; color: var(--navy); border: 1px solid var(--line); background: var(--paper);
+            padding: 6px 10px; border-radius: 2px; margin-bottom: 22px;
+        }
+        .bf-num { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(3rem, 5.2vw, 4.2rem); line-height: 1; color: var(--navy); font-variant-numeric: tabular-nums; }
+        .bf-sub { font-size: .86rem; color: var(--text-dim); margin: 12px 0 20px; min-height: 3.9em; }
+        .bf-title { font-family: var(--serif); font-size: 1.16rem; line-height: 1.28; font-weight: 500; color: var(--navy); margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); }
+        .bf-wide {
+            margin-top: 26px; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 34px;
+            padding: 30px 36px; background: var(--navy); color: var(--cream-card); border-radius: 4px; box-shadow: 8px 8px 0 var(--sage);
+        }
+        .bf-wide .bf-num { color: var(--cream-card); }
+        .bf-wide p { font-family: var(--serif); font-size: clamp(1.05rem, 1.7vw, 1.3rem); line-height: 1.35; max-width: 46ch; }
+        .bf-wide small { display: block; font-family: var(--sans); font-size: .76rem; color: var(--sage); margin-top: 10px; letter-spacing: .02em; }
+        @media (max-width: 900px) {
+            .bf-grid { grid-template-columns: 1fr; gap: 22px; }
+            .bf-sub { min-height: 0; }
+            .bf-wide { grid-template-columns: 1fr; gap: 14px; padding: 26px 24px; }
+            .bf-card, .bf-wide { box-shadow: 6px 6px 0 var(--sage); }
+        }
+</style>
 </head>
 <body class="grau opt-a">
 
@@ -812,6 +847,41 @@
                     <span class="stat-num" data-count="6" data-dec="0" data-suf=" years">6 years</span>
                     <span class="stat-label">with the same fashion brand. In three of them, 9.4x cumulative ROAS and 7,000+ attributed purchases</span>
                     <img class="stat-obj" src="../grau/cabide.webp" alt="" loading="lazy" decoding="async">
+                </div>
+            </div>
+
+            <div class="bf">
+                <div class="bf-head reveal">
+                    <div>
+                        <span class="eyebrow">Black Friday 2026</span>
+                        <h3>November for the brands <em>we run.</em></h3>
+                    </div>
+                    <p class="bf-note">Revenue from the store itself, not from the ad dashboard. November 2026 against the same period in 2025.</p>
+                </div>
+                <div class="bf-grid">
+                    <article class="bf-card reveal">
+                        <span class="bf-tag">Craft brewery</span>
+                        <span class="bf-num">+27%</span>
+                        <p class="bf-sub">in store revenue in November, with 31% more orders than the year before</p>
+                        <h4 class="bf-title">Brewery closes Black Friday 27% above 2025, on a store we built from scratch</h4>
+                    </article>
+                    <article class="bf-card reveal">
+                        <span class="bf-tag">Surf wax</span>
+                        <span class="bf-num">+59%</span>
+                        <p class="bf-sub">in store revenue in November. The Black Friday campaign returned 11.8x on Meta</p>
+                        <h4 class="bf-title">Surf brand opens Black Friday on October 30 and sells 59% more than the year before</h4>
+                    </article>
+                    <article class="bf-card reveal">
+                        <span class="bf-tag">Bean-to-bar chocolate</span>
+                        <span class="bf-num">3.3x</span>
+                        <p class="bf-sub">the online store's November revenue over the year before, in the first month of operation</p>
+                        <h4 class="bf-title">Chocolate brand triples store sales in its first month with ads live</h4>
+                    </article>
+                </div>
+                <div class="bf-wide reveal">
+                    <span class="bf-num">+27.8%</span>
+                    <p>The stores we run grew at almost twice the market rate in November.
+                        <small>Brazilian market: +14.2%, according to Prax's Black Friday 2026 study.</small></p>
                 </div>
             </div>
             <div class="case reveal">
